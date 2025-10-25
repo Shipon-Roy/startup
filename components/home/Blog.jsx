@@ -60,10 +60,10 @@ export default function Blog() {
           className="w-full mx-auto text-center"
           style={{ maxWidth: "570px", marginBottom: "100px" }}
         >
-          <h2 className="mb-4 text-3xl font-bold !leading-tight text-black dark:text-white sm:text-4xl md:text-[45px]">
+          <h2 className="mb-4 text-3xl font-bold !leading-tight text-gray-200 sm:text-4xl md:text-[45px]">
             Our Latest Blogs
           </h2>
-          <p className="text-base !leading-relaxed text-body-color md:text-lg">
+          <p className="text-base !leading-relaxed text-body-color text-gray-400 md:text-lg">
             There are many variations of passages of Lorem Ipsum available but
             the majority have suffered alteration in some form.
           </p>
@@ -72,7 +72,7 @@ export default function Blog() {
         <div className="grid grid-cols-1 gap-x-8 gap-y-10 md:grid-cols-2 md:gap-x-6 lg:gap-x-8 xl:grid-cols-3">
           {blogPosts.map((post, idx) => (
             <div key={idx} className="w-full">
-              <div className="group relative overflow-hidden rounded-sm bg-gray-800 shadow-one duration-300 hover:shadow-two dark:bg-dark dark:hover:shadow-gray-dark">
+              <div className="group relative overflow-hidden rounded-sm bg-gray-800 shadow-one duration-300 hover:shadow-two ">
                 <Link
                   href={post.link}
                   className="relative block aspect-[37/22] w-full"
@@ -92,17 +92,17 @@ export default function Blog() {
                   <h3>
                     <Link
                       href={post.link}
-                      className="mb-4 block text-xl font-bold text-black hover:text-primary dark:text-white dark:hover:text-primary sm:text-2xl"
+                      className="mb-4 block text-xl font-bold text-gray-200 hover:text-primary   sm:text-2xl"
                     >
                       {post.title}
                     </Link>
                   </h3>
-                  <p className="mb-6 border-b border-body-color border-opacity-10 pb-6 text-base font-medium text-body-color dark:border-white dark:border-opacity-10">
+                  <p className="mb-6 border-b border-body-color border-opacity-10 pb-6 text-base font-medium text-body-color text-gray-400">
                     {post.description}
                   </p>
 
                   <div className="flex items-center">
-                    <div className="mr-5 flex items-center border-r border-body-color border-opacity-10 pr-5 dark:border-white dark:border-opacity-10 xl:mr-3 xl:pr-3 2xl:mr-5 2xl:pr-5">
+                    <div className="mr-5 flex items-center border-r border-body-color border-opacity-10 pr-5 border-white   xl:mr-3 xl:pr-3 2xl:mr-5 2xl:pr-5">
                       <div className="mr-4">
                         <div className="relative h-10 w-10 overflow-hidden rounded-full">
                           <Image
@@ -114,19 +114,21 @@ export default function Blog() {
                         </div>
                       </div>
                       <div className="w-full">
-                        <h4 className="mb-1 text-sm font-medium text-dark dark:text-white">
+                        <h4 className="mb-1 text-sm font-medium text-dark text-gray-200">
                           By {post.author.name}
                         </h4>
-                        <p className="text-xs text-body-color">
+                        <p className="text-xs text-body-color text-gray-400">
                           {post.author.role}
                         </p>
                       </div>
                     </div>
                     <div className="inline-block">
-                      <h4 className="mb-1 text-sm font-medium text-dark dark:text-white">
+                      <h4 className="mb-1 text-sm font-medium text-dark text-gray-200">
                         Date
                       </h4>
-                      <p className="text-xs text-body-color">{post.date}</p>
+                      <p className="text-xs text-body-color text-gray-400">
+                        {post.date}
+                      </p>
                     </div>
                   </div>
                 </div>

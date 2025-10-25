@@ -9,10 +9,10 @@ export default function Users() {
       <Container>
         {/* Section Title */}
         <div className="w-full mx-auto text-center max-w-[570px] mb-[100px]">
-          <h2 className="mb-4 text-3xl font-bold leading-tight text-black dark:text-white sm:text-4xl md:text-[45px]">
+          <h2 className="mb-4 text-3xl font-bold leading-tight  text-gray-100 sm:text-4xl md:text-[45px]">
             What Our Users Says
           </h2>
-          <p className="text-base leading-relaxed text-body-color md:text-lg">
+          <p className="text-base leading-relaxed text-body-color md:text-lg text-gray-400">
             There are many variations of passages of Lorem Ipsum available but
             the majority have suffered alteration in some form.
           </p>
@@ -39,10 +39,10 @@ export default function Users() {
           ].map((user, index) => (
             <div
               key={index}
-              className="w-full rounded-sm bg-gray-800 p-8 shadow-two duration-300 hover:shadow-one dark:bg-dark dark:shadow-three dark:hover:shadow-gray-dark lg:px-5 xl:px-8"
+              className="w-full rounded-sm bg-gray-800 p-8 shadow-two duration-300 hover:shadow-one lg:px-5 xl:px-8"
             >
               {/* Stars */}
-              <div className="mb-5 flex items-center space-x-1 text-yellow">
+              <div className="mb-5 flex items-center space-x-1 text-yellow text-orange-300">
                 {[...Array(5)].map((_, i) => (
                   <svg
                     key={i}
@@ -57,7 +57,7 @@ export default function Users() {
               </div>
 
               {/* Review Text */}
-              <p className="mb-8 border-b border-body-color border-opacity-10 pb-8 text-base leading-relaxed text-body-color dark:border-white dark:border-opacity-10 dark:text-white">
+              <p className="mb-8 border-b border-body-color border-opacity-10 pb-8 text-base leading-relaxed text-body-color   text-gray-300">
                 “Our members are so impressed. It's intuitive. It's clean. It's
                 distraction free. If you're building a community.”
               </p>
@@ -73,10 +73,12 @@ export default function Users() {
                   />
                 </div>
                 <div>
-                  <h3 className="mb-1 text-lg font-semibold text-dark dark:text-white lg:text-base xl:text-lg">
+                  <h3 className="mb-1 text-lg font-semibold text-dark text-gray-200 lg:text-base xl:text-lg">
                     {user.name}
                   </h3>
-                  <p className="text-sm text-body-color">{user.title}</p>
+                  <p className="text-sm text-body-color text-gray-400">
+                    {user.title}
+                  </p>
                 </div>
               </div>
             </div>

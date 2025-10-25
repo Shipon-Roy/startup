@@ -12,10 +12,10 @@ export default function Help() {
           className="w-full mx-auto text-center"
           style={{ maxWidth: "570px", marginBottom: "80px" }}
         >
-          <h2 className="mb-4 text-3xl font-bold !leading-tight text-black dark:text-white sm:text-4xl md:text-[45px]">
+          <h2 className="mb-4 text-3xl font-bold !leading-tight  text-gray-200 sm:text-4xl md:text-[45px]">
             We are ready to help
           </h2>
-          <p className="text-base !leading-relaxed text-body-color md:text-lg">
+          <p className="text-base !leading-relaxed text-gray-300 md:text-lg">
             There are many variations of passages of Lorem Ipsum available but
             the majority have suffered alteration in some form.
           </p>
